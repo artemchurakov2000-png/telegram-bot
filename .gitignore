@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.log
+
+# Данные бота (НЕ загружаем!)
+users_database.json
+users_database_backup.json
+backups/
+emergency_backups/
+data/
+
+# Резервные копии кода
+bot_backup.py
+bot_backup_*.py
+
+# Конфигурация
+config.py
+
+# Системные
+.DS_Store
+Thumbs.db
+desktop.ini
